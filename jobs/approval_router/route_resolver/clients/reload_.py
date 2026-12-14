@@ -45,6 +45,18 @@ RELOAD_LOCAL_ROUTE_MAP: dict[str, int] = {
         # case/extra-space tolerant).
         "reload-musonoi-kas", "reload-musonoi - kas", "reload-musonoi- kas",
         "reload-musonoi-sak", "reload-musonoi - sak", "reload-musonoi- sak",
+        # Added 2026-12-14 (per Jay): MKM - SAKANIA, same destination as the
+        # existing MKM - KAS route. Picklist spelling unconfirmed ("SAKANIA" vs the
+        # older "SAK"), so both spellings and the usual hyphen/space variants listed.
+        "reload-mkm - sakania", "reload-mkm-sakania", "reload-mkm- sakania", "reload-mkm - sak", "reload-mkm-sak", "reload-mkm- sak",
+        # Added 2026-12-14 (per Jay): METALKOL - SAKANIA, same destination as the
+        # existing METALKOL - KAS route. Picklist spelling unconfirmed ("SAKANIA" vs the
+        # older "SAK"), so both spellings and the usual hyphen/space variants listed.
+        "reload-metalkol - sakania", "reload-metalkol-sakania", "reload-metalkol- sakania", "reload-metalkol - sak", "reload-metalkol-sak", "reload-metalkol- sak",
+        # Added 2026-12-14 (per Jay): ZFM - SAKANIA, same destination as the
+        # existing ZFM - KAS route. Picklist spelling unconfirmed ("SAKANIA" vs the
+        # older "SAK"), so both spellings and the usual hyphen/space variants listed.
+        "reload-zfm - sakania", "reload-zfm-sakania", "reload-zfm- sakania", "reload-zfm - sak", "reload-zfm-sak", "reload-zfm- sak",
     )
 }
 RELOAD_LOCAL_ROUTE_MAP.update({
@@ -66,6 +78,10 @@ RELOAD_LOCAL_ROUTE_MAP.update({
         # (Kisanfu) = Fungurume. Spelling variants as above.
         "reload-jovi mine - kas", "reload-jovi mine-kas", "reload-jovi mine- kas",
         "reload-jovi mine - sak", "reload-jovi mine-sak", "reload-jovi mine- sak",
+        # Added 2026-12-14 (per Jay): KFM - SAKANIA, same destination as the
+        # existing KFM - KAS route. Picklist spelling unconfirmed ("SAKANIA" vs the
+        # older "SAK"), so both spellings and the usual hyphen/space variants listed.
+        "reload-kfm - sakania", "reload-kfm-sakania", "reload-kfm- sakania", "reload-kfm - sak", "reload-kfm-sak", "reload-kfm- sak",
         # Added 2026-11-12 (per Jay): HCM - KAS is Fungurume (first added
         # 2026-11-11 as Kolwezi by mistake). Not to be confused with HMC - KAS,
         # which is Kolwezi. Spelling variants listed (matching is already
