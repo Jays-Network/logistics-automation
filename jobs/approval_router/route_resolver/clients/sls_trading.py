@@ -31,6 +31,8 @@ SELFTEST_CASES = [
     ('SLS TRADING-NDOLA-WALVIS BAY', None, None, 3307122635788164),
     # Added 2026-11-11 (new sheet created by copy of NDOLA-WALVIS BAY).
     ('SLS TRADING-KATIMA-WALVIS BAY', None, None, 7676122092490628),
+    # Added 2026-12-14 (new sheet created by copy of NDOLA-DBN).
+    ('SLS TRADING-DRC-DBN', None, None, 4582972998242180),
 ]
 
 
